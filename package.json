@@ -4,7 +4,7 @@
 	"description": "Editable services list block for the NorthWing Digital assessment.",
 	"author": "Fernando Falcon",
 	"license": "GPL-2.0-or-later",
-	"main": "build/index.js",
+	"main": "build/wing-services-list/index.js",
 	"scripts": {
 		"build": "wp-scripts build --webpack-copy-php --blocks-manifest",
 		"format": "wp-scripts format",
