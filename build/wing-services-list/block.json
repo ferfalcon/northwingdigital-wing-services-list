@@ -1,0 +1,111 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "northwing/wing-services-list",
+  "version": "0.1.0",
+  "title": "Wing Services List",
+  "category": "widgets",
+  "icon": "index-card",
+  "description": "Create and display an editor-managed list of services with titles, descriptions, visuals, and links.",
+  "keywords": [
+    "services",
+    "service list",
+    "wing"
+  ],
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Services that move the work forward"
+    },
+    "intro": {
+      "type": "string",
+      "default": "Shape each service with a title, short description, and a visual."
+    },
+    "services": {
+      "type": "array",
+      "default": [
+        {
+          "title": "Strategy",
+          "description": "Clarify the work, define the path, and prioritize the next move.",
+          "icon": "01",
+          "visualId": 0,
+          "visualUrl": "",
+          "visualAlt": "",
+          "linkUrl": "",
+          "linkLabel": "Learn more",
+          "featured": false
+        },
+        {
+          "title": "Design",
+          "description": "Turn service ideas into polished experiences that are easy to understand.",
+          "icon": "02",
+          "visualId": 0,
+          "visualUrl": "",
+          "visualAlt": "",
+          "linkUrl": "",
+          "linkLabel": "Learn more",
+          "featured": true
+        },
+        {
+          "title": "Delivery",
+          "description": "Launch, measure, and improve with practical systems built for real teams.",
+          "icon": "03",
+          "visualId": 0,
+          "visualUrl": "",
+          "visualAlt": "",
+          "linkUrl": "",
+          "linkLabel": "Learn more",
+          "featured": false
+        }
+      ]
+    },
+    "layout": {
+      "type": "string",
+      "default": "cards"
+    },
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "showVisuals": {
+      "type": "boolean",
+      "default": true
+    },
+    "showLinks": {
+      "type": "boolean",
+      "default": true
+    },
+    "imageShape": {
+      "type": "string",
+      "default": "rounded"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#FF6D43"
+    },
+    "theme": {
+      "type": "string",
+      "default": "light"
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "textdomain": "wing-services-list",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}
