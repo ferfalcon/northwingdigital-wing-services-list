@@ -4,7 +4,7 @@ Wing Services List is a WordPress block plugin that lets editors build and maint
 
 ## Installation
 
-1. Copy all the files into `wp-content/plugins/`.
+1. Copy or clone this repository into `wp-content/plugins/wing-services-list/`.
 2. From the plugin directory, run `npm install` if dependencies are not installed.
 3. Run `npm run build` to generate production assets.
 4. Activate **Wing Services List** in the WordPress Plugins screen.
